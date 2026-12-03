@@ -27,7 +27,8 @@ class ezpmInfo
     static function info()
     {
         return array( 'Name' => "eZ Private Messaging",
-                      'Version' => "0.10.5",
+                      'Version' => "0.10.6",
+                      'Official status' => "Supported",
                       'Copyright' => "Copyright (C) 2006-2008 Bartek Modzelewski",
                       'Author' => "Bartek Modzelewski",
                       'License' => "GNU General Public License v2.0",
